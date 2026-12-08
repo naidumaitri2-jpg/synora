@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#eef5fb">
+  <title>SYNORA 3.0 — Your World. One Intelligence.</title>
+  <link rel="icon" type="image/png" href="synora-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="themes.css">
+</head>
+<body>
+  <div id="authScreen" class="auth-screen">
+    <div class="auth-card">
+      <div class="auth-logo"><img class="auth-wordmark" src="synora-logo.png" alt="SYNORA — Learn, Explore, Achieve"></div>
+      <p class="eyebrow">YOUR WORLD. ONE INTELLIGENCE.</p>
+      <h1>Welcome to <span>SYNORA</span></h1>
+      <div id="welcomeEntry">
+        <p class="muted">Sign in to your workspace or create a Viewer account.</p>
+        <button class="primary full" id="enterAppBtn" type="button">Enter SYNORA</button>
+        <button class="secondary full" id="welcomeSignupBtn" type="button" style="margin-top:10px">Create a Viewer account</button>
+      </div>
+      <div id="authFallback" class="hidden">
+        <p class="muted">Sign in to your Owner or Viewer workspace.</p>
+        <form id="authForm">
+          <label class="form-label">Access type<select class="field" id="authRole"><option value="owner">Owner</option><option value="viewer">Viewer</option></select></label>
+          <label class="form-label"><span id="authIdentityCaption">Owner email (if set)</span><input id="authIdentity" autocomplete="username" maxlength="254" placeholder="Enter your Owner email if configured"></label>
+          <label class="form-label">Password<span class="password-input-wrap"><input id="authPassword" type="password" autocomplete="current-password" required placeholder="Enter the selected access password"><button class="password-toggle" id="toggleAuthPassword" type="button" aria-label="Show password" aria-controls="authPassword">Show</button></span></label>
+          <button class="primary full" type="submit" id="authSubmit">Continue</button>
+        </form>
+        <button class="secondary full" id="showSignup" type="button" style="margin-top:10px">New here? Create a Viewer account</button>
+        <p class="auth-note">Each Viewer has a separate workspace and can add items but cannot edit or delete them.</p>
+      </div>
+      <div id="signupPanel" class="hidden">
+        <p class="muted">Create your own Viewer workspace using your email address and a password.</p>
+        <form id="signupForm">
+          <label class="form-label">Email address<input class="field" id="signupEmail" type="email" autocomplete="email" maxlength="254" required placeholder="you@example.com"></label>
+          <label class="form-label">Password<span class="password-input-wrap"><input class="field" id="signupPassword" type="password" autocomplete="new-password" minlength="12" maxlength="256" required placeholder="At least 12 characters"><button class="password-toggle" id="toggleSignupPassword" type="button" aria-label="Show password" aria-controls="signupPassword">Show</button></span></label>
+          <label class="form-label">Confirm password<input class="field" id="signupPasswordConfirm" type="password" autocomplete="new-password" minlength="12" maxlength="256" required placeholder="Enter the password again"></label>
+          <button class="primary full" type="submit">Create Viewer account</button>
+        </form>
+        <p class="auth-note">Email ownership is not verified. Your email is used as your sign-in ID. Anyone with the share link can create an account.</p>
+        <p id="signupMessage" class="message"></p>
+        <button class="secondary full" id="signupBack" type="button">Back to sign in</button>
+      </div>
+      <p id="authMessage" class="message"></p>
+    </div>
+  </div>
+
+  <div id="appShell" class="app-shell hidden">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand"><img class="brand-wordmark" src="synora-logo.png" alt="SYNORA — Learn, Explore, Achieve"></div>
+      <div class="workspace-label">WORKSPACE</div>
+      <nav id="nav">
+        <button class="nav-item active" data-page="dashboard"><span>◈</span> Dashboard</button>
+        <button class="nav-item" data-page="tasks"><span>✓</span> Tasks</button>
+        <button class="nav-item" data-page="notes"><span>▤</span> Smart Notes</button>
+        <button class="nav-item" data-page="study"><span>⌁</span> Study Planner</button>
+        <button class="nav-item" data-page="files"><span>▣</span> File Intelligence</button>
+        <button class="nav-item" data-page="finance"><span>◉</span> Finance</button>
+        <button class="nav-item" data-page="analytics"><span>▥</span> Analytics</button>
+        <button class="nav-item" data-page="focus"><span>◷</span> Focus Mode</button>
+        <button class="nav-item" data-page="briefing"><span>☼</span> Daily Briefing</button>
+        <button class="nav-item" data-page="settings"><span>⚙</span> Settings & Backup</button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="user-chip"><div class="avatar" id="userAvatar">S</div><div class="user-meta"><b id="userName">User</b><small id="userEmail"></small></div></div>
+        <button class="nav-item logout" id="logoutBtn"><span>↪</span> Sign out</button>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="mobile-menu" id="menuBtn" aria-label="Open menu">☰</button>
+        <div><p class="eyebrow" id="topEyebrow">YOUR PERSONAL WORKSPACE</p><h2 id="pageTitle">Dashboard</h2></div>
+        <div class="top-actions"><span class="date-pill" id="todayLabel"></span><button class="icon-button" id="quickAddBtn" title="Quick add">＋</button></div>
+      </header>
+      <div id="pageContent" class="page-content"></div>
+      <footer> <span>SYNORA 3.0</span><span>YOUR WORLD. ONE INTELLIGENCE.</span></footer>
+    </main>
+  </div>
+
+  <div id="toast" class="toast"></div>
+  <div id="modalRoot"></div>
+  <script src="app.js"></script>
+</body>
+</html>
