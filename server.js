@@ -162,7 +162,15 @@ async function verifyPassword(password, user) {
 
 app.use(helmet({ contentSecurityPolicy: false }));
 app.use(express.json({ limit: "2mb" }));
-app.use(express.static(path.join(ROOT, "public")));
+const PUBLIC_FILES = new Set([
+  "index.html", "app.js", "script.js", "style.css", "styles.css", "themes.css",
+  "synora-bg.jpg.webp", "synora-icon.png", "synora-logo.png"
+]);
+app.get("/", (req, res) => res.sendFile(path.join(ROOT, "index.html")));
+app.get("/:file", (req, res, next) => {
+  if (PUBLIC_FILES.has(req.params.file)) return res.sendFile(path.join(ROOT, req.params.file));
+  next();
+});
 app.use("/api/auth", rateLimit({ windowMs: 15 * 60 * 1000, limit: 30, standardHeaders: true, legacyHeaders: false }));
 
 function auth(req, res, next) {
@@ -599,7 +607,7 @@ app.post("/api/restore", auth, (req, res) => {
   res.json({ ok: true, message: "Your SYNORA data was restored. File attachments must be uploaded again if they were not included in the backup." });
 });
 
-app.get("*", (req, res) => res.sendFile(path.join(ROOT, "public", "index.html")));
+app.get("*", (req, res) => res.sendFile(path.join(ROOT, "index.html")));
 app.use((err, req, res, next) => {
   const message = err instanceof multer.MulterError
     ? (err.code === "LIMIT_FILE_SIZE" ? "Each file must be 25 MB or smaller." : "Upload limit reached.")
