@@ -162,11 +162,14 @@ async function verifyPassword(password, user) {
 
 app.use(helmet({ contentSecurityPolicy: false }));
 app.use(express.json({ limit: "2mb" }));
+
+// Static files: the page is public/index.html (SYNORA v3.0).
+// Only these files are served from the project root; server.js, store.json, .env etc. stay private.
 const PUBLIC_FILES = new Set([
-  "index.html", "app.js", "script.js", "style.css", "styles.css", "themes.css",
+  "app.js", "styles.css", "themes.css",
   "synora-bg.jpg.webp", "synora-icon.png", "synora-logo.png"
 ]);
-app.get("/", (req, res) => res.sendFile(path.join(ROOT, "index.html")));
+app.get("/", (req, res) => res.sendFile(path.join(ROOT, "public", "index.html")));
 app.get("/:file", (req, res, next) => {
   if (PUBLIC_FILES.has(req.params.file)) return res.sendFile(path.join(ROOT, req.params.file));
   next();
@@ -607,7 +610,7 @@ app.post("/api/restore", auth, (req, res) => {
   res.json({ ok: true, message: "Your SYNORA data was restored. File attachments must be uploaded again if they were not included in the backup." });
 });
 
-app.get("*", (req, res) => res.sendFile(path.join(ROOT, "index.html")));
+app.get("*", (req, res) => res.sendFile(path.join(ROOT, "public", "index.html")));
 app.use((err, req, res, next) => {
   const message = err instanceof multer.MulterError
     ? (err.code === "LIMIT_FILE_SIZE" ? "Each file must be 25 MB or smaller." : "Upload limit reached.")
