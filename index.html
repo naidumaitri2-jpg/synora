@@ -1,0 +1,224 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SYNORA | Personal Productivity Workspace</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+  <aside class="sidebar" id="sidebar">
+    <div class="brand">
+      <div class="brand-icon">✦</div>
+      <div>SYNORA<span>PERSONAL WORKSPACE</span></div>
+    </div>
+
+    <p class="nav-label">WORKSPACE</p>
+    <nav>
+      <button class="nav-btn active" data-page="dashboard" onclick="showPage('dashboard',this)">◈ Dashboard</button>
+      <button class="nav-btn" data-page="tasks" onclick="showPage('tasks',this)">☑ Tasks</button>
+      <button class="nav-btn" data-page="notes" onclick="showPage('notes',this)">▤ Smart Notes</button>
+      <button class="nav-btn" data-page="planner" onclick="showPage('planner',this)">▦ Study Planner</button>
+      <button class="nav-btn" data-page="files" onclick="showPage('files',this)">▧ File Manager</button>
+    </nav>
+
+    <div class="sidebar-bottom">
+      <div class="user-card">
+        <div class="avatar">S</div>
+        <div><b>My Workspace</b><small>Personal Account</small></div>
+      </div>
+      <p class="version">SYNORA v1.0 · YOUR WORLD, ONE INTELLIGENCE.</p>
+    </div>
+  </aside>
+
+  <main class="main">
+
+    <header class="topbar">
+      <button class="menu-btn" onclick="toggleSidebar()">☰</button>
+      <div class="breadcrumb">SYNORA <span>/</span> <b id="pageName">Dashboard</b></div>
+      <div class="top-right">
+        <span class="online-dot"></span> All systems ready
+      </div>
+    </header>
+
+    <div class="content">
+
+      <!-- DASHBOARD -->
+
+      <section class="page active" id="dashboard">
+        <div class="welcome">
+          <div>
+            <span class="eyebrow">✦ YOUR PERSONAL INTELLIGENCE HUB</span>
+            <h1>Welcome to <span>SYNORA.</span></h1>
+            <p>Your ideas, plans and everyday activities — all in one place.</p>
+          </div>
+          <div class="welcome-symbol">✧</div>
+        </div>
+
+        <div class="stats-grid">
+          <div class="stat-card purple">
+            <span>☑</span><p>Total Tasks</p><h2 id="dashTasks">0</h2><small>Tasks in your workspace</small>
+          </div>
+          <div class="stat-card cyan">
+            <span>✓</span><p>Completed</p><h2 id="dashDone">0</h2><small>Tasks completed</small>
+          </div>
+          <div class="stat-card pink">
+            <span>▤</span><p>Smart Notes</p><h2 id="dashNotes">0</h2><small>Saved notes</small>
+          </div>
+          <div class="stat-card orange">
+            <span>▦</span><p>Study Plans</p><h2 id="dashPlans">0</h2><small>Planned sessions</small>
+          </div>
+        </div>
+
+        <div class="dashboard-grid">
+          <div class="panel">
+            <div class="panel-heading">
+              <div><h3>Quick Actions</h3><p>What would you like to do?</p></div>
+              <span>✧</span>
+            </div>
+            <div class="quick-grid">
+              <button onclick="showPage('tasks')"><b>☑</b><span>Add Task</span><small>Manage activities</small></button>
+              <button onclick="showPage('notes')"><b>▤</b><span>Create Note</span><small>Save your ideas</small></button>
+              <button onclick="showPage('planner')"><b>▦</b><span>Study Plan</span><small>Organize learning</small></button>
+            </div>
+          </div>
+
+          <div class="panel">
+            <div class="panel-heading">
+              <div><h3>Today's Overview</h3><p>Your productivity summary</p></div>
+              <span>◷</span>
+            </div>
+            <div class="progress-info">
+              <span>Task completion</span>
+              <b id="completionText">0%</b>
+            </div>
+            <div class="progress-track"><div id="completionBar"></div></div>
+            <div class="overview-row"><span>Pending tasks</span><b id="pendingOverview">0</b></div>
+            <div class="overview-row"><span>Completed tasks</span><b id="completedOverview">0</b></div>
+            <div class="overview-row"><span>Saved notes</span><b id="notesOverview">0</b></div>
+          </div>
+        </div>
+
+        <div class="panel">
+          <div class="panel-heading">
+            <div><h3>Recent Tasks</h3><p>Your latest activities</p></div>
+            <button class="text-button" onclick="showPage('tasks')">View all →</button>
+          </div>
+          <div id="recentTasks" class="recent-list"></div>
+        </div>
+      </section>
+
+      <!-- TASKS -->
+
+      <section class="page" id="tasks">
+        <div class="section-title">
+          <span class="eyebrow">✦ PERSONAL PRODUCTIVITY</span>
+          <h1>Task <span>Manager.</span></h1>
+          <p>Organize your responsibilities and stay on track.</p>
+        </div>
+
+        <div class="panel">
+          <h3>Create New Task</h3>
+          <form id="taskForm" class="form-grid">
+            <input id="taskTitle" placeholder="Enter task title..." required>
+            <select id="taskPriority">
+              <option>Normal</option><option>High</option><option>Low</option>
+            </select>
+            <input type="date" id="taskDate">
+            <button class="primary-btn" type="submit">＋ Add Task</button>
+          </form>
+        </div>
+
+        <div class="task-filters">
+          <button class="filter active" onclick="filterTasks('All',this)">All</button>
+          <button class="filter" onclick="filterTasks('Pending',this)">Pending</button>
+          <button class="filter" onclick="filterTasks('Completed',this)">Completed</button>
+        </div>
+        <div id="taskList"></div>
+      </section>
+
+      <!-- NOTES -->
+
+      <section class="page" id="notes">
+        <div class="section-title">
+          <span class="eyebrow">✦ YOUR DIGITAL NOTEBOOK</span>
+          <h1>Smart <span>Notes.</span></h1>
+          <p>Capture your thoughts, knowledge and important information.</p>
+        </div>
+
+        <div class="panel">
+          <h3>Create a New Note</h3>
+          <form id="noteForm">
+            <input id="noteTitle" placeholder="Note title..." required>
+            <textarea id="noteContent" placeholder="Write your thoughts here..." required></textarea>
+            <div class="note-form-bottom">
+              <select id="noteCategory">
+                <option>Personal</option><option>Study</option><option>Projects</option><option>Ideas</option>
+              </select>
+              <button class="primary-btn" type="submit">＋ Save Note</button>
+            </div>
+          </form>
+        </div>
+        <div class="notes-grid" id="notesList"></div>
+      </section>
+
+      <!-- STUDY PLANNER -->
+
+      <section class="page" id="planner">
+        <div class="section-title">
+          <span class="eyebrow">✦ LEARNING & DEVELOPMENT</span>
+          <h1>Study <span>Planner.</span></h1>
+          <p>Build a learning routine that works for you.</p>
+        </div>
+
+        <div class="panel">
+          <h3>Schedule a Study Session</h3>
+          <form id="planForm" class="form-grid">
+            <input id="planSubject" placeholder="Subject name..." required>
+            <input id="planTopic" placeholder="Topic to study..." required>
+            <input type="date" id="planDate" required>
+            <input type="time" id="planTime" required>
+            <button class="primary-btn" type="submit">＋ Add Session</button>
+          </form>
+        </div>
+        <div class="panel">
+          <div class="panel-heading"><div><h3>Your Learning Schedule</h3><p>All planned sessions</p></div></div>
+          <div id="planList"></div>
+        </div>
+      </section>
+
+      <!-- FILE MANAGER -->
+
+      <section class="page" id="files">
+        <div class="section-title">
+          <span class="eyebrow">✦ DIGITAL ORGANIZATION</span>
+          <h1>File <span>Manager.</span></h1>
+          <p>Browse and organize documents from your device.</p>
+        </div>
+
+        <div class="panel upload-panel">
+          <div class="upload-icon">⇧</div>
+          <h3>Upload Your Files</h3>
+          <p>Choose documents, images, PDFs or other files.</p>
+          <input type="file" id="fileInput" multiple>
+          <label for="fileInput" class="primary-btn upload-label">Choose Files</label>
+        </div>
+        <div class="panel">
+          <div class="panel-heading"><div><h3>Your Uploaded Files</h3><p>Files selected in this session</p></div></div>
+          <div id="fileList"></div>
+        </div>
+      </section>
+
+    </div>
+  </main>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script src="script.js"></script>
+</body>
+</html>

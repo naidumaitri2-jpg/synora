@@ -1,0 +1,374 @@
+{
+  "users": [
+    {
+      "id": "b9fff705-5bdd-45df-920e-a38060ba5550",
+      "role": "owner",
+      "name": "Owner",
+      "createdAt": "2026-12-07T06:57:34.280Z",
+      "tokenVersion": 0,
+      "email": "maitrinaidupinninti@gmail.com"
+    },
+    {
+      "id": "a8abdcfb-ba07-4130-9868-34018aea8a43",
+      "role": "viewer",
+      "name": "Viewer",
+      "createdAt": "2026-12-07T08:49:51.427Z",
+      "tokenVersion": 6,
+      "passwordSalt": "96f7f478b604b207ba3347970ba57829",
+      "passwordHash": "ca1ec690adb70b497f70321203b02df51f886d05be7633bbcb4cff3be758fb60796bfafd98d9f14e3c7a5062ed48a343ebd9475f91810809b143028f26c19e15"
+    },
+    {
+      "id": "0ef4ae22-1e66-49e4-a3cc-13a15a6b9a59",
+      "role": "viewer",
+      "name": "prathika",
+      "createdAt": "2026-12-07T12:27:18.151Z",
+      "tokenVersion": 0,
+      "passwordSalt": "c8ea79a1fe3d0a3694fc84bffed86d81",
+      "passwordHash": "48167ede31b6dcf5633dc0eda693bd175435a6619c8752d7b92a6f8263297ab8db0b6df7ef605a6cb209c95deb53cc0a12bb0dd4ac38a12e131513cf39ef090e"
+    },
+    {
+      "id": "2c1706e6-fc88-4ebc-a538-f17d1c28586b",
+      "role": "viewer",
+      "name": "nipun",
+      "createdAt": "2026-12-07T12:36:46.047Z",
+      "tokenVersion": 1,
+      "passwordSalt": "ae99e2b2310fc3d1bf427e572ec75563",
+      "passwordHash": "63fcc2dce184c2ef12906c63cd363c7d040589a0850a2e930b516f858b68e783bcc89c0ee592114bf2d232d2966f7df16818a598fc15310ed4e4978c37b7a89f"
+    },
+    {
+      "id": "6c0996da-61b8-4d36-bb7f-d51d76b3625a",
+      "role": "viewer",
+      "name": "eshwar",
+      "createdAt": "2026-12-07T12:39:30.950Z",
+      "tokenVersion": 0,
+      "passwordSalt": "6974fd47a17af3a65f3efe0e6174c0dc",
+      "passwordHash": "4b65b2c224622d55ef5619b42dd0c2bec3a2b870b08d18d82aba711f3449843fadff76b54285800f4dec5a9a6832a74b1146e9b9782a738f945c561910ec3a09"
+    },
+    {
+      "id": "7040eb05-105f-4c92-8e2c-cb8bb97ee993",
+      "role": "viewer",
+      "name": "gayathri",
+      "createdAt": "2026-12-07T12:45:23.814Z",
+      "tokenVersion": 1,
+      "passwordSalt": "013c7d591dae8aa13ecc87b1d510eaa2",
+      "passwordHash": "1b64fd4654362a08614da76b1b8b38dff131e558150155e07801f62e17eb151e4a0ec98b9f65b06ff2d793ec9f5d1d64534a67f96c643e9506ecda70c676e0d7"
+    },
+    {
+      "id": "1bd04877-10f6-4a50-ad7b-c1963586086c",
+      "role": "viewer",
+      "name": "yeswitha",
+      "createdAt": "2026-12-07T13:09:20.953Z",
+      "tokenVersion": 0,
+      "passwordSalt": "3c29763743f40bcbea76fd0e6d8ca577",
+      "passwordHash": "1b556db72955496ed02c5b9551fa627c476d4424c4ec511cc62e77cd4399295cc22e182804f85eb8b0d445adb74b743237de47a223c0db137b9dd6f003a1a15a"
+    },
+    {
+      "id": "9b658098-ebd0-4416-9ef0-35fcc583dcab",
+      "role": "viewer",
+      "name": "chandrinaidusridevi",
+      "email": "chandrinaidusridevi@gmail.com",
+      "createdAt": "2026-12-07T13:23:22.666Z",
+      "tokenVersion": 0,
+      "passwordSalt": "920636e74a58cd12f4996d03a59977d9",
+      "passwordHash": "8dab86eb490b209143208a63ff1ac18ffee77d133f9f17a12a2e0233ef80200f9e6fd896ac3794c0202407514470f2cf209272c6399855f4a87c588c2285a2d8"
+    },
+    {
+      "id": "7fcecb7e-5866-4c30-a0ff-574058f7c11d",
+      "role": "viewer",
+      "name": "chandu",
+      "createdAt": "2026-12-07T13:29:27.327Z",
+      "tokenVersion": 0,
+      "passwordSalt": "4f1c95218ff92954fd9782f53dbe3c97",
+      "passwordHash": "4f3d6904e4cf88878093f8865d3c63e032e19f85c431bb1d6133e3a58356508e8b24889d450cd5552b1a80fcea6228610b1f6b735c903c693d24218ee62f0d22"
+    },
+    {
+      "id": "a4540a9a-710d-413d-990f-3981b63f6d42",
+      "role": "viewer",
+      "name": "ramavaththirupathi63",
+      "email": "ramavaththirupathi63@gmail.com",
+      "createdAt": "2026-12-07T13:58:38.845Z",
+      "tokenVersion": 0,
+      "passwordSalt": "125cea301dba53a2e0e08f340cbb750b",
+      "passwordHash": "1b273ec41b12f099286c053259e7788fb6ffa685b61eaa8c45ee8b18f93f40dcc0819f96bcc73db575db33792b1a9f049c4c8b07cefcf42b1f547b3f011fd008"
+    },
+    {
+      "id": "59c13884-cda7-4657-9db5-c0ff7a490964",
+      "role": "viewer",
+      "name": "gsstanmayee",
+      "email": "gsstanmayee@gmail.com",
+      "createdAt": "2026-12-07T14:01:05.928Z",
+      "tokenVersion": 0,
+      "passwordSalt": "5de98cf8bd77d3981c47077cc1b177f9",
+      "passwordHash": "f323e54f917a8a9cae28882e5556f8fefb789ef2503548c77c351f13ffc701af2115c3801ccf65a9a038398fdd3ecb0739d578362ec9ca9902e8aa3dbe0b47e7"
+    },
+    {
+      "id": "3437ff9f-f60d-479c-9ae7-9132c120ca8c",
+      "role": "viewer",
+      "name": "leenaasa15",
+      "email": "leenaasa15@gmail.com",
+      "createdAt": "2026-12-07T14:05:53.728Z",
+      "tokenVersion": 0,
+      "passwordSalt": "5b55cd714b7f522f5a334d74fd1489b5",
+      "passwordHash": "22b8c42ae8270d9d75feb965de0170a9bb20e4547128ae9fefb1c9d9e978160769b35aed893d9d2a9158680ba5949f23b57aeab50a066c4914c108bfec0aaa7d"
+    },
+    {
+      "id": "1107969b-dd7b-4a87-8140-43bcdf2a9bf1",
+      "role": "viewer",
+      "name": "manishapalakurthi01",
+      "email": "manishapalakurthi01@gmail.com",
+      "createdAt": "2026-12-07T14:10:49.363Z",
+      "tokenVersion": 0,
+      "passwordSalt": "6215ba2f09a6d3f6c870df04b16ac046",
+      "passwordHash": "c1b51574361bed7842a2009ef60dfa7453df4254ec72fc6c5b74518a2f845f02fcf66ce581ab3fc81ddb91ca1c8defca9127bd7585aad315b3ac3371400d3ee5"
+    },
+    {
+      "id": "ff72d304-6c2e-48fe-b164-d190c2cb25b5",
+      "role": "viewer",
+      "name": "vnipuntej01",
+      "email": "vnipuntej01@gmail.com",
+      "createdAt": "2026-12-07T14:13:29.417Z",
+      "tokenVersion": 0,
+      "passwordSalt": "32f77b53d8fb72f71407c90ac67f6530",
+      "passwordHash": "764e6f7a9c7e4fa3a152aef4cc6bc46aabd93d0cb6e5adecea2a420e5a50a003a18fd007c0029040223b91f04880e670802a040e2ce1c4ca67d36fb963afeeaa"
+    },
+    {
+      "id": "01732d5a-3ad2-48ca-8679-f54960a45dbb",
+      "role": "viewer",
+      "name": "akshathg009",
+      "email": "akshathg009@gmail.com",
+      "createdAt": "2026-12-07T14:47:31.927Z",
+      "tokenVersion": 0,
+      "passwordSalt": "66e6463bf8b33cf5e7c452fafea0681b",
+      "passwordHash": "5872268fbaab1f2cd8e02234361be624cf5f20f5660897a52d72313e717862f0b12c85d5678148343803da415c8d2becb943442696a730932a5e36bb4069cfd5"
+    }
+  ],
+  "records": {
+    "b9fff705-5bdd-45df-920e-a38060ba5550": {
+      "focus": [
+        {
+          "id": "84f31ba6-d1c2-4f0a-a7e0-058f50c2c8e3",
+          "minutes": 1,
+          "date": "2026-12-07"
+        }
+      ],
+      "expenses": [
+        {
+          "id": "1796645950558.4016",
+          "title": "dosa",
+          "amount": 100,
+          "category": "Food",
+          "date": "2026-12-07",
+          "time": "17:49"
+        },
+        {
+          "id": "1796645994541.552",
+          "title": "BUS",
+          "amount": 150,
+          "category": "Travel",
+          "date": "2026-12-07",
+          "time": "15:49"
+        },
+        {
+          "id": "1796654013722.6194",
+          "title": "notebook",
+          "amount": 15000,
+          "category": "Food",
+          "date": "2026-12-07",
+          "time": "20:03"
+        }
+      ],
+      "settings": [
+        {
+          "key": "focusRooms",
+          "rooms": [
+            {
+              "id": "1796640130849.5295",
+              "name": "Focus Room",
+              "goal": "",
+              "focusMinutes": 25,
+              "breakMinutes": 5,
+              "sound": "off",
+              "notifications": false
+            }
+          ],
+          "activeRoomId": "1796640130849.5295"
+        },
+        {
+          "key": "financeBudget",
+          "monthlyAmount": 3000,
+          "monthsRemaining": 1
+        },
+        {
+          "key": "colorTheme",
+          "value": "sage"
+        }
+      ],
+      "tasks": [],
+      "notes": [
+        {
+          "id": "1796640178598.1836",
+          "title": "Hello",
+          "body": "Hi",
+          "createdAt": "2026-12-07T10:42:58.598Z"
+        }
+      ],
+      "plans": [
+        {
+          "id": "1796640244784.3506",
+          "subject": "Maths",
+          "date": "2026-12-07",
+          "startTime": "16:16",
+          "endTime": "16:25",
+          "duration": 9,
+          "goal": "Study"
+        }
+      ]
+    },
+    "a8abdcfb-ba07-4130-9868-34018aea8a43": {},
+    "0ef4ae22-1e66-49e4-a3cc-13a15a6b9a59": {},
+    "2c1706e6-fc88-4ebc-a538-f17d1c28586b": {},
+    "6c0996da-61b8-4d36-bb7f-d51d76b3625a": {},
+    "7040eb05-105f-4c92-8e2c-cb8bb97ee993": {},
+    "1bd04877-10f6-4a50-ad7b-c1963586086c": {},
+    "9b658098-ebd0-4416-9ef0-35fcc583dcab": {
+      "settings": [
+        {
+          "key": "financeBudget",
+          "monthlyAmount": 5000,
+          "monthsRemaining": 1
+        },
+        {
+          "key": "colorTheme",
+          "value": "turquoise"
+        }
+      ],
+      "expenses": [
+        {
+          "id": "61a9a293-2d60-469c-a197-29f75231709e",
+          "title": "Food",
+          "amount": 200,
+          "category": "Food",
+          "date": "2026-12-07",
+          "time": "19:28"
+        },
+        {
+          "id": "8baac785-228e-40a0-b57d-de00111deee8",
+          "title": "Train",
+          "amount": 24000,
+          "category": "Food",
+          "date": "2026-12-07",
+          "time": "19:29"
+        }
+      ],
+      "plans": [
+        {
+          "id": "ca44b200-b343-4078-8b75-1db2e89d7b85",
+          "subject": "Mathes",
+          "date": "2026-12-07",
+          "startTime": "18:08",
+          "endTime": "20:09",
+          "duration": 121,
+          "goal": ""
+        },
+        {
+          "id": "7d3607fd-7705-415e-b9ab-5e25d922645b",
+          "subject": "Science",
+          "date": "2026-12-20",
+          "startTime": "20:10",
+          "endTime": "23:10",
+          "duration": 180,
+          "goal": "Complete"
+        }
+      ]
+    },
+    "7fcecb7e-5866-4c30-a0ff-574058f7c11d": {},
+    "a4540a9a-710d-413d-990f-3981b63f6d42": {},
+    "59c13884-cda7-4657-9db5-c0ff7a490964": {},
+    "3437ff9f-f60d-479c-9ae7-9132c120ca8c": {},
+    "1107969b-dd7b-4a87-8140-43bcdf2a9bf1": {},
+    "ff72d304-6c2e-48fe-b164-d190c2cb25b5": {},
+    "01732d5a-3ad2-48ca-8679-f54960a45dbb": {
+      "settings": [
+        {
+          "key": "colorTheme",
+          "value": "powder-blue"
+        }
+      ]
+    }
+  },
+  "files": {
+    "b9fff705-5bdd-45df-920e-a38060ba5550": [],
+    "a8abdcfb-ba07-4130-9868-34018aea8a43": [],
+    "0ef4ae22-1e66-49e4-a3cc-13a15a6b9a59": [],
+    "2c1706e6-fc88-4ebc-a538-f17d1c28586b": [],
+    "6c0996da-61b8-4d36-bb7f-d51d76b3625a": [],
+    "7040eb05-105f-4c92-8e2c-cb8bb97ee993": [],
+    "1bd04877-10f6-4a50-ad7b-c1963586086c": [],
+    "9b658098-ebd0-4416-9ef0-35fcc583dcab": [
+      {
+        "id": "21044f76-f7f0-4438-996d-1e97ad2e13c0",
+        "name": "IMG-20261202-WA0010.jpg",
+        "storedName": "bd41a3ac-aee0-4b83-a1d5-927d85c0d9d5.jpg",
+        "size": 222291,
+        "mime": "image/jpeg",
+        "subject": "CS",
+        "resourceType": "PYQs",
+        "uploadedAt": "2026-12-07T14:12:12.270Z"
+      }
+    ],
+    "7fcecb7e-5866-4c30-a0ff-574058f7c11d": [],
+    "a4540a9a-710d-413d-990f-3981b63f6d42": [],
+    "59c13884-cda7-4657-9db5-c0ff7a490964": [],
+    "3437ff9f-f60d-479c-9ae7-9132c120ca8c": [],
+    "1107969b-dd7b-4a87-8140-43bcdf2a9bf1": [],
+    "ff72d304-6c2e-48fe-b164-d190c2cb25b5": [],
+    "01732d5a-3ad2-48ca-8679-f54960a45dbb": []
+  },
+  "activity": {
+    "b9fff705-5bdd-45df-920e-a38060ba5550": {
+      "totalSeconds": 4213
+    },
+    "a8abdcfb-ba07-4130-9868-34018aea8a43": {
+      "totalSeconds": 0
+    },
+    "0ef4ae22-1e66-49e4-a3cc-13a15a6b9a59": {
+      "totalSeconds": 102
+    },
+    "2c1706e6-fc88-4ebc-a538-f17d1c28586b": {
+      "totalSeconds": 0
+    },
+    "6c0996da-61b8-4d36-bb7f-d51d76b3625a": {
+      "totalSeconds": 91
+    },
+    "7040eb05-105f-4c92-8e2c-cb8bb97ee993": {
+      "totalSeconds": 321
+    },
+    "1bd04877-10f6-4a50-ad7b-c1963586086c": {
+      "totalSeconds": 5
+    },
+    "9b658098-ebd0-4416-9ef0-35fcc583dcab": {
+      "totalSeconds": 2309
+    },
+    "7fcecb7e-5866-4c30-a0ff-574058f7c11d": {
+      "totalSeconds": 0
+    },
+    "a4540a9a-710d-413d-990f-3981b63f6d42": {
+      "totalSeconds": 46
+    },
+    "59c13884-cda7-4657-9db5-c0ff7a490964": {
+      "totalSeconds": 36
+    },
+    "3437ff9f-f60d-479c-9ae7-9132c120ca8c": {
+      "totalSeconds": 10
+    },
+    "1107969b-dd7b-4a87-8140-43bcdf2a9bf1": {
+      "totalSeconds": 113
+    },
+    "ff72d304-6c2e-48fe-b164-d190c2cb25b5": {
+      "totalSeconds": 27
+    },
+    "01732d5a-3ad2-48ca-8679-f54960a45dbb": {
+      "totalSeconds": 70
+    }
+  }
+}
